@@ -84,9 +84,9 @@ print('Exercise 4:', hometown_info())
 #  "<key> = <value>"
 
 def list_home_town_items():
-    home_town_items = ''
+    home_town_items = []
     for i, value in home_town.items():
-        home_town_items += f'{i} = {value} '
+        home_town_items.append(f'{i} = {value}')
 
     return home_town_items
 
